@@ -1,0 +1,3 @@
+"""
+Mini CDP Application Package.
+"""

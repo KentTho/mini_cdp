@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Environments
+.env
+.venv
+.venv/
+env/
+venv/
+ENV/
+
+# Cache and Build
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Security and Credentials
+node_modules/
+*.log
+*.key
+*.pem
+firebase*.json
+serviceAccount*.json
